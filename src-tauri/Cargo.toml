@@ -1,0 +1,24 @@
+[workspace]
+members = [".", "crates/pulse-wave-core"]
+resolver = "2"
+
+[package]
+name = "pulse-viewer"
+version = "1.0.0"
+license = "GPL-3.0-or-later"
+edition = "2021"
+default-run = "pulse-viewer"
+
+[build-dependencies]
+tauri-build = { version = "=2.6.3", features = [] }
+
+[dependencies]
+anyhow = "1"
+notify = "6.1"
+pulse-wave-core = { path = "crates/pulse-wave-core" }
+serde = { version = "1", features = ["derive"] }
+tauri = { version = "=2.11.5", features = [] }
+tauri-plugin-dialog = "=2.7.1"
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]

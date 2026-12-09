@@ -1,0 +1,6 @@
+{
+  "identifier": "viewer-local",
+  "description": "File picker and events for the local desktop window",
+  "windows": ["main"],
+  "permissions": ["core:default", "dialog:allow-open"]
+}
